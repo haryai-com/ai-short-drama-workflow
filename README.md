@@ -57,7 +57,7 @@ For a Chinese edition of each chapter, see [README.zh-CN.md](README.zh-CN.md).
 
 ## Real tests
 
-Every clip below was made on HaryAI with the cheapest settings that show the point (480p, 5 seconds), from Lin's character sheet:
+Every clip below was made on HaryAI with the cheapest settings that show the point (mostly 480p, 5 seconds), from Lin's character sheet:
 
 | Clip | What it shows | Chapter |
 |---|---|---|

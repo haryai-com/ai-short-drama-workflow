@@ -16,19 +16,21 @@ We first read one line with a voice tool ([`lin-line.wav`](../examples/clips/lin
 
 > You told me this city never sleeps. Tonight, neither do I.
 
-Then we gave Lin's character sheet and that audio to Seedance 2.0 mini (480p, 5 seconds, 9:16, sound on). The prompt:
+Then we gave Lin's character sheet and that audio to Seedance 2.5 Flash (720p, 5 seconds, 9:16, sound on). The scene needs conflict and has to make sense: she has been followed all the way, can't shake him, and turns to face him; "You told me" says she knows him. An over-the-shoulder shot shows only the follower's blurred shoulder and the back of his head, so the audience knows who she's talking to without a second character sheet. The prompt:
 
 ```
-Image 1 is the character sheet for Lin: keep her face, slick black low ponytail, black hooded zip jacket, black T-shirt, dark trousers and white sneakers exactly as in image 1. Audio 1 is her line and her voice. Night, a rainy neon-lit city street, wet pavement reflecting pink and blue signs. Lin walks into frame, stops, turns to the camera and says the line in audio 1 in that voice, with lip sync. Medium close-up, slow push-in, soft rain, cinematic.
+Image 1 is the character sheet for Lin: keep her face, slick black low ponytail, black hooded zip jacket, black T-shirt, dark trousers and white sneakers exactly as in image 1. Audio 1 is her line and her voice. Night, heavy rain, a narrow street under a neon shop sign. Over-the-shoulder shot: in the foreground, out of focus, the shoulder and the back of the head of the man who has been following her, his face never seen. Lin, soaked from running, stands under the awning facing him, still catching her breath. She holds his gaze, takes one small step toward him and says the line in audio 1 in that voice, low and cold, with lip sync; her face stays controlled, only her jaw tightens. Rain streaks through the neon light, pink and blue reflections on her wet jacket. No subtitles, no text on the signs.
 ```
 
 The result ([video](../examples/clips/lin-speaks-reference-audio.mp4)):
 
 <img src="../examples/clips/lin-speaks-reference-audio-frames.webp" width="600">
 
-Transcribed back, the clip's sound reads "You told me this city never sleeps. Tonight neither do I.", word for word the recording. Lin matches her sheet: she walks in, stops and says the line to camera.
+Transcribed back, the clip's sound reads "You told me this city never sleeps. Tonight neither do I.", word for word the recording. Lin matches her sheet: she comes out of the rain, stops in front of him and says it low.
 
-This used the cheapest Seedance, 2.0 mini, at its lowest resolution, 480p. At least with a short line and a face to camera, that is enough to keep the mouth in sync.
+Two things didn't follow the prompt: she walks up from a distance instead of standing under the awning, and the neon sign still shows garbled letters despite "no text on the signs". Garbled signs are common: cover them in the edit, or ask for signs that are shapes only.
+
+We first tried the same line on the cheapest Seedance, 2.0 mini, at 480p. The mouth matched too, but the picture was clearly worse, and she spoke to an empty camera, so nobody could tell whom she was talking to. A dialogue shot fails less on lip-sync than on the audience not knowing why the line is said.
 
 ## Judgement calls in a dialogue shot
 

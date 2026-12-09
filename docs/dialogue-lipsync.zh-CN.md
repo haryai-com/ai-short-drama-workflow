@@ -16,19 +16,21 @@
 
 > You told me this city never sleeps. Tonight, neither do I.
 
-然后把 Lin 的人设图和这段音频一起交给 Seedance 2.0 mini（480p，5 秒，9:16，打开声音）。提示词：
+然后把 Lin 的人设图和这段音频一起交给 Seedance 2.5 Flash（720p，5 秒，9:16，打开声音）。这场戏要有冲突，又要讲得通：她一路被人跟着，跑不掉了，转身面对他；台词里的「You told me」说明她认识这个人。用过肩镜头，跟踪者只露出虚化的肩膀和后脑，观众知道她在跟谁说话，又不需要第二个角色的人设图。提示词：
 
 ```
-Image 1 is the character sheet for Lin: keep her face, slick black low ponytail, black hooded zip jacket, black T-shirt, dark trousers and white sneakers exactly as in image 1. Audio 1 is her line and her voice. Night, a rainy neon-lit city street, wet pavement reflecting pink and blue signs. Lin walks into frame, stops, turns to the camera and says the line in audio 1 in that voice, with lip sync. Medium close-up, slow push-in, soft rain, cinematic.
+Image 1 is the character sheet for Lin: keep her face, slick black low ponytail, black hooded zip jacket, black T-shirt, dark trousers and white sneakers exactly as in image 1. Audio 1 is her line and her voice. Night, heavy rain, a narrow street under a neon shop sign. Over-the-shoulder shot: in the foreground, out of focus, the shoulder and the back of the head of the man who has been following her, his face never seen. Lin, soaked from running, stands under the awning facing him, still catching her breath. She holds his gaze, takes one small step toward him and says the line in audio 1 in that voice, low and cold, with lip sync; her face stays controlled, only her jaw tightens. Rain streaks through the neon light, pink and blue reflections on her wet jacket. No subtitles, no text on the signs.
 ```
 
 结果（[视频](../examples/clips/lin-speaks-reference-audio.mp4)）：
 
 <img src="../examples/clips/lin-speaks-reference-audio-frames.webp" width="600">
 
-把成片的声音转回文字，是「You told me this city never sleeps. Tonight neither do I.」，和配音一字不差。人物和人设图一致：她走进画面、停下、对着镜头说完这句。
+把成片的声音转回文字，是「You told me this city never sleeps. Tonight neither do I.」，和配音一字不差。人物和人设图一致：她从雨里走到他面前停下，压低声音说完这句。
 
-这一条用的是 Seedance 里最便宜的 2.0 mini 和最低的 480p。至少在台词短、人正对镜头的时候，这样的设置也能对上口型。
+两处没照提示词：她是从远处走过来，不是一开始就站在屋檐下；写了「招牌上不要文字」，霓虹招牌上还是一串乱码字母。乱码招牌很常见，要么在后期遮掉，要么让招牌只出现图形。
+
+我们先用最便宜的 2.0 mini、480p 试过同一句台词，口型也对得上，但画质差一截，而且只拍了她对着空镜头说话，看不出在跟谁说。台词镜头最怕的不是对不上口型，而是观众不知道为什么要说这句话。
 
 ## 写台词镜头的几个判断
 
