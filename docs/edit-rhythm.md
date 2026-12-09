@@ -1,21 +1,19 @@
 # Edit rhythm: cutting generated shots into an episode
 
-> This chapter is a first draft; field notes are welcome in the issues.
-
 A generated clip is not a finished shot. The first second or two may not be moving yet, the end may drag, and an action in the middle may run half a beat slow. Put two clips side by side and the folds of a jacket, the hair or the direction of the light differ a little. The edit does two jobs. It keeps only the usable seconds of each clip. Then it joins them into an episode with no visible seams that people want to keep watching.
 
-This chapter is about the judgments in that edit: how long a shot stays, where to cut, how to hide drift between shots, and when to stop hiding and generate again.
+The examples here come from the 万物生 canvas; the editing methods are standard shooting and editing craft. The trade-offs, such as when to hide a flaw and when to reshoot, are our judgment.
 
 ## Generated length is not used length
 
-In the 万物生 canvas (exported in [ai-film-director-workbench](https://github.com/Phantomlau3674/ai-film-director-workbench), `sources/neowow-wanwusheng`), 50 of the 111 generation nodes are set to 15 seconds, the most common length. Yet a shot in a short drama usually stays on screen for a few seconds. A 15-second generation often ends up as several shots in the episode, not one.
+In the 万物生 canvas (exported in [ai-film-director-workbench](https://github.com/Phantomlau3674/ai-film-director-workbench), `sources/neowow-wanwusheng`), 50 of the 111 generation nodes are set to 15 seconds, the most common length. A 15-second generation often ends up as several shots in the episode, not one.
 
 The canvas does it two ways:
 
 - **Several shots cut inside one generation.** 32 of the 98 distinct prompts mention hard cuts, many of them cuts inside the clip, written as "镜头1, 镜头2, 镜头3" (shot 1, 2, 3), for example "本段8秒由Seedance在内部处理2个镜头之间的硬切hard cut" (in these 8 seconds Seedance makes the hard cut between two shots itself). Shots from the same generation share faces, light and colour.
 - **One continuous take.** 21 prompts ask for a single take, filled by the actors' movement and the camera, and the editor picks the usable part.
 
-How to choose:
+How to choose (reasoning):
 
 | | Several shots in one generation | Each shot generated alone |
 |---|---|---|
@@ -24,7 +22,7 @@ How to choose:
 | Room in the edit | The model chose the cut points | You choose them |
 | Suits | Tight runs of shots in one scene, like a fast exchange of lines or a fight combination | Key shots, close-ups, shots that need several tries |
 
-Either way, generate a little longer than the shot needs, with some slack at both ends, so the edit has room to cut. HaryAI's [AI film page](https://haryai.com/en/ai-film) puts it this way: plan on about three generations for every shot that makes the cut, and on using only part of each clip.
+Either way, generate a little longer than the shot needs, with some slack at both ends, so the edit has room to cut. HaryAI's [AI film page](https://haryai.com/en/ai-film) plans on about three generations for every shot that makes the cut, using only part of each clip. That's the rule of thumb people in the trade quote, not a measured figure.
 
 ## Cut the rhythm with the cheap version first
 
@@ -48,14 +46,15 @@ Now you know before the final how long each shot is, which action it starts on a
 
 (Rhythm: slow, stop, focus pull, stop, rushed, stop. A one-second empty shot, a slow rack focus, then one second held on the cloth bag: three seconds of delayed reveal, the emotional core of the scene.)
 
-Rhythm isn't only an editing matter. Decide where a clip speeds up and where it stops while writing the prompt, and the model gives you material that cuts. The edit then tightens the rhythm within that material.
+Decide where a clip speeds up and where it stops while writing the prompt, and the model gives you material that cuts. The edit then tightens the rhythm within it.
 
 Some editing judgments:
 
 - **Vary shot length.** Equal shots make a flat rhythm. Short, fast cuts where tension rises; a longer shot where the feeling settles.
 - **Keep the pauses.** The canvas's "brief silence beat" and "1秒空镜" (a one-second empty shot) are pauses on purpose. Stopping before a twist or a cliffhanger hits harder than pushing on.
-- **Watch for slowed action.** 25 canvas prompts say "NOT slow motion", so the author kept getting action slowed down. Slow motion kills a scene. If an action comes out slow, first try cutting out its middle. If that doesn't work, generate again. Don't speed it up in the edit: sped-up movement and voices look and sound wrong.
-- **The unit of rhythm is the episode.** A hook in the first seconds, conflict that moves in the middle, and an end on a cliffhanger, or nobody taps the next episode. Any shot that can go without hurting those three, goes.
+- **Watch for slowed action.** 25 canvas prompts say "NOT slow motion", so the author was clearly guarding against slowed action. Slow motion kills a scene. If an action comes out slow, first try cutting out its middle. If that doesn't work, generate again. Don't speed it up in the edit: sped-up movement and voices look and sound wrong.
+- **Plan the rhythm per episode.** Get to the conflict early and end on a cliffhanger. Any shot that can go without hurting those two, goes. That's our view; no platform has published data on it.
+- **Some hard lines on episode length.** China's NRTA defines a micro-drama as a series with episodes "少于二十分钟" (under twenty minutes) (official: [《微短剧发展管理办法》](https://www.nrta.gov.cn/art/2026/7/31/art_1588_73827.html)). YouTube Shorts run up to 3 minutes (official: [YouTube help](https://support.google.com/youtube/answer/12779649)). Instagram doesn't recommend reels over 3 minutes to new audiences (official: [Instagram help](https://help.instagram.com/2720958398006062)). Douyin is reported to have capped live-action drama episodes at 3 minutes from June 2026, with AI dramas and comic dramas not yet covered (reported: [tvoao](https://www.tvoao.com/a/224298.aspx); the platform's notice not opened). All read 2026-12-10.
 
 ## Cut in the middle of an action
 
@@ -73,7 +72,7 @@ The canvas writes the idea out:
 
 Another is having people leave the frame: "最后3秒丹眉走出画面右侧为下一镜头做剪辑准备" (in the last 3 seconds Danmei walks out of frame right, ready for the cut to the next shot), and "所有人从画面边缘出画+绝不画面中间消失或淡出" (everyone exits at the edge of the frame, never vanishing or fading mid-frame). Once someone has walked out, the next shot can start anywhere. It's the cleanest cut point there is.
 
-So leave cut points while writing the prompt: let an action run past the end of the clip, have people exit at the end, or end on a pose the next shot can pick up. Prompt example: [`prompts/edit-rhythm-cut-points.en.txt`](../prompts/edit-rhythm-cut-points.en.txt) (Chinese: [`.zh.txt`](../prompts/edit-rhythm-cut-points.zh.txt)).
+Leave cut points while writing the prompt: let an action run past the end of the clip, have people exit at the end, or end on a pose the next shot can pick up. Prompt example: [`prompts/edit-rhythm-cut-points.en.txt`](../prompts/edit-rhythm-cut-points.en.txt) (Chinese: [`.zh.txt`](../prompts/edit-rhythm-cut-points.zh.txt)).
 
 ## Hiding drift between shots
 

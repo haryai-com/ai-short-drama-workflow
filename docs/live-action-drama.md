@@ -1,71 +1,50 @@
-# Live-action dramas: judged against real actors
+# Live-action dramas: viewers judge them as real people
 
-> This chapter is a first draft; field notes are welcome in the issues.
+The biggest difference between a photoreal AI short drama and an anime drama is that viewers compare it with real actors and real rooms. This chapter covers two things: how to make it look real, and where the faces come from and how platforms police them. It rests on works whose making was reported in public, and on what platforms and regulators have said.
 
-The big difference between an AI live-action drama (a short drama in a realistic style) and an anime drama is the standard viewers hold it to. Anime viewers know they're watching drawings. Live-action viewers compare, without thinking, to real actors, real rooms and real phone footage. Skin too smooth, a blank stare, an expression too full, a camera too steady for a human hand: any one of these says "AI", and they scroll on.
+## How some works were made
 
-So most of the work in live action goes into looking real. This chapter covers where it most often gives itself away, why, and how to avoid it in the prompt, the choice of shots and the edit.
+| Work | What was reported | Source |
+|---|---|---|
+| 《纸手机》 (*Paper Phone*, about 5 minutes, no live actors) | Two people, 3 days, tens of millions of plays. The only real prop is the hand-drawn paper phone, because AI-generated drawing movements came out "too smooth" | Reported: [Nandu via Sichuan Online](https://cbgc.scol.com.cn/news/7460798) 2026-04-06, [Beijing Daily](https://news.bjd.com.cn/2026/04/02/11667242.shtml) 2026-04-02 |
+| 《斩仙台AI真人版》 (81 episodes) | 12 people. Storyboards took over 20 days, the whole thing about 30. About 40 shots per episode. Over 100 million plays in 6 days. AI struggles with complex emotions such as "suppressed anger" and "restrained joy", so the team made up for it with slow motion, close-ups and sound | Reported: [Red Star News on Tencent News](https://news.qq.com/rain/a/20260325A04TMO00) 2026-03-25 |
+| 《丧尸清道夫》 (*Zombie Cleaner*) | One person, 10 days, Seedance 2.0, over 46 million Douyin views. The lead is a robot with a pixel-screen face, because "a real face can deform after a few shots" | Reported: [Tencent News](https://news.qq.com/rain/a/20260515A09X1300) 2026-05-15 |
+| 《霍去病》 (*Huo Qubing*) | The viral story was "3 people, 48 hours, 3,000 yuan, 80 episodes". The director says the team was close to 20 people, the 3,000 yuan was compute only, 48 hours was working time, and there are just two clips of 4 and 6 minutes | Reported: [Newrank on Tencent News](https://news.qq.com/rain/a/20260309A07RZF00) 2026-03-10 |
 
-## Acting: smaller and more specific
+《霍去病》 is here as a warning. Many "a few people, a few days, a few hundred yuan" stories about AI dramas are hearsay. Go back to what the makers themselves said.
 
-The most common problem is acting that's too full. The model plays "smile", "surprise" or "anger" as the stock screen expression: a toothy grin, eyes wide, every feature straining. Real people rarely look like that, and viewers see it at once.
+## Looking real: three lessons from the reports
 
-The 万物生 canvas (exported in [ai-film-director-workbench](https://github.com/Phantomlau3674/ai-film-director-workbench), `sources/neowow-wanwusheng`) is an anime drama, but what it asks of its realistic passages is telling. Of its 98 distinct video prompts, 11 say "克制" (restrained) and 12 say "不夸张" or "NOT exaggerated". The most specific one reads:
+**Write the body, not the emotion word.** The 《斩仙台》 team found complex emotion the hardest part and covered it with camera language. The photoreal passages of the 万物生 canvas (the `sources/neowow-wanwusheng` export in [ai-film-director-workbench](https://github.com/Phantomlau3674/ai-film-director-workbench)) show another way: instead of "surprised", say what the body does.
 
 > 瞬间表情变化——眉头皱起，嘴巴微张，肩膀和胸口微微抽紧，是真实人吃了一惊的反应（不是影视剧那种夸张表演，是日常生活里真实的"卧槽"反应）。
+>
+> (A sudden change: brows knit, mouth slightly open, shoulders and chest tighten a little. A real person's start of surprise, not screen acting, the everyday "oh shit" reaction.)
 
-(Her face changes at once: brows draw together, mouth opens a little, shoulders and chest tighten slightly. A real person's start of surprise, not screen overacting; the everyday "oh shit" reaction.)
+Of the canvas's 98 distinct video prompts, 12 say "not exaggerated" (in Chinese or English) and 11 say "restrained". The character sheets chapter hit the same problem: ask for a smile, get a toothy grin, and the face looks fake at once (see [character sheets](character-sheets.md)).
 
-The way it's written is worth copying. It never says "surprised". It says what the body does (brows, mouth, shoulders, chest), then which kind of surprise it is (everyday, not performed). A model acting out movements is easier to control than one acting out an emotion word.
+**When AI can't make something look right, replace it.** In 《纸手机》 the drawing motion was too smooth, so a real prop went in. In 《丧尸清道夫》 a human face wouldn't hold, so the lead has none. Test first, find what gives it away, then decide: rewrite the prompt, shoot it for real, or write around it.
 
-The character-sheet chapter ran into the same thing: ask for "smiling" and you get a toothy laugh, and the skin and neck instantly look fake (see [Character sheets](character-sheets.md)). The rule is the same: small expressions, specific body movements, no big emotion words.
+**Every shot needs a camera you can name.** The canvas's photoreal passages ask for handheld in 34 prompts, for example "a locked shot with a faint handheld breath (not a camera move, just a hand's natural small sway)". 25 say "NOT slow motion" so actions aren't slowed down. Light gets a named source, such as "the cold blue-white light of a computer screen as the key light on Danmei's face". How to write moves: [camera moves](camera-moves.md).
 
-## Camera: as if someone is holding it
+Prompt example: [`prompts/live-action-realism.en.txt`](../prompts/live-action-realism.en.txt) (Chinese [`.zh.txt`](../prompts/live-action-realism.zh.txt)).
 
-Real footage always moves a little, always has a focal length, and its light always comes from somewhere. AI footage often gives itself away by being too perfect: steady as a dolly track, with light from nowhere in particular.
+## Where the faces come from
 
-What the canvas does in its realistic passages:
+Industry workers told the Beijing News that faces generated from scratch tend to look unreal. So the trade uses "padding" (adjusting from one or more photos of real people) and "face blending" (mixing features from several faces), and the photos are often taken straight from social media. In the drama 《桃花簪》, a crude villain wore a makeup artist's face; after he spoke out, the character's look was replaced (reported: [Beijing News on Sina](https://finance.sina.com.cn/wm/2026-04-03/doc-inhteptm8949299.shtml) 2026-04-03).
 
-- **Handheld.** 34 prompts ask for it ("手持" in Chinese or "handheld"), for example "固定镜头带极轻微的手持呼吸感（不是机位移动，是手持自然的微小晃动）" (a fixed shot with a very slight handheld breathing; not a camera move, just the natural sway of a hand).
-- **A named lens.** "焦段50mm prime lens" and "35mm" come up again and again. The focal length sets the perspective and the background blur. Write it and the picture behaves like a real lens.
-- **Light with a source.** "电脑屏幕的冷蓝白光做主光源照亮丹眉的脸" (the cold blue-white light of the computer screen is the key light on Danmei's face), "窗帘缝的微弱晨光在画面边缘" (faint morning light through the gap in the curtains at the edge of frame). Saying where light comes from is far more believable than "cinematic lighting".
+Platforms now police this:
 
-More isn't better. Everyday scenes get handheld and natural light; formal or oppressive scenes can use a steady camera. What matters is that every shot has a way of being shot you can name, not a vague "premium look". Writing camera moves: [Camera moves](camera-moves.md).
+- Hongguo forbids highly similar faces across dramas and characters, requires every character in a drama to be clearly distinct, and bans using characters, costumes, styling or prop designs from others' works without permission (reported: [Sina Finance](https://finance.sina.com.cn/wm/2026-07-23/doc-iniivihw9404493.shtml) 2026-07-23).
+- Hongguo says it has blocked, removed or fixed 43,992 works suspected of likeness infringement, 99% before publication. It admits face blending gets past some of its checks. Since 9 November, creators can upload rights documents for their AI characters in advance (reported: [IT Home on ifeng](https://tech.ifeng.com/c/8y7xmjXeKhK) 2026-11-17).
+- In December 2026 the NRTA reported clearing 42,000 items of "stolen faces and voices" and set out "everything aired is reviewed, all by humans" (reported: [Yicai on Sina](https://finance.sina.cn/2026-12-02/detail-inkauhky9269729.d.html) 2026-12-02).
 
-## Shot sizes: short dramas are about faces
+So a face in a live-action drama is either a real person who licensed it, or a person you designed who looks like no one, with the records kept. On HaryAI, real photos work as Seedance references. Get the person's written consent first. If a frame looks like a celebrity, Seedance may refuse it with a copyright error (see [Seedance errors](https://haryai.com/en/docs/seedance-errors#copyright)).
 
-Vertical dramas are watched on phones. The frame is narrow, most shots are close shots and close-ups, and viewers mostly watch faces. For AI live action that has two consequences:
+## Rules before release (China)
 
-- **Face consistency comes first.** Every character has a sheet, and every shot gets its sheet (see [Character sheets](character-sheets.md)). On HaryAI, real people's photos work as Seedance references, so a real actor's photo can be the base of a sheet. Get that person's consent before using their face.
-- **Use two-shots sparingly.** Two people in a vertical frame makes each face small, and two people in one shot are more likely to swap features. Shoot dialogue as shot and reverse shot: one person per shot, cutting back and forth. Several characters: [Multiple characters](multi-character.md).
+- **AI labels.** China's labelling measures for AI-generated content took effect on 1 September 2025: a visible label at the start of a video, a hidden label in the file metadata, and platforms prompt you to declare AI content when posting (official: [CAC](https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm) 2025-03-14).
+- **Tiers.** The NRTA sorts AI micro-dramas into three tiers from 1 July 2026. Over 800,000 yuan of investment, or subjects such as politics, the military, diplomacy, ethnicity, religion or the judiciary, makes a "key" drama; 300,000 to 800,000 yuan is "regular"; under 300,000 is "other" (official, via [Xinhua](https://www.news.cn/politics/20260625/7264a728b3a54314a5e1aff934c6f585/c.html) 2026-06-25).
+- **Takedowns may come without a reason.** 《菩提临世真人AI版》 went live on 31 March and topped Hongguo's chart. By 27 April it couldn't be found on Hongguo, and neither the platform nor the producer explained why (reported: [Red Star News on Sohu](https://www.sohu.com/a/1015105426_116237) 2026-04-27).
 
-## Where it gives itself away
-
-| Where | Why | What to do |
-|---|---|---|
-| Hands and fingers | Extra or fused fingers, odd grips on objects | In shots with complex hand work, frame on the face; where the hands must be seen, generate a separate insert and keep a take where they're right |
-| Lips | The longer the line, the more the lips drift | One or two short lines per shot; split long speeches over several shots (see [Dialogue and lip sync](dialogue-lipsync.md)) |
-| Text in the picture | Signs, screens and papers often show gibberish | Keep text out of the main subject or in the blurred background; composite text that must be read in post |
-| Skin and eyes | Too smooth, too clean, eyes not looking at anything | Write real skin texture and where the eyes look; make the sheet itself look like a real person first |
-| Speed | Action tends to come out slowed and floaty | 25 canvas prompts say "NOT slow motion"; write "normal speed" |
-
-Hide what you can in the edit (inserts, a change of shot size) and regenerate what you can't; see [Edit rhythm](edit-rhythm.md).
-
-Prompt example: [`prompts/live-action-realism.en.txt`](../prompts/live-action-realism.en.txt) (Chinese: [`.zh.txt`](../prompts/live-action-realism.zh.txt)).
-
-## Realistic pictures meet moderation more often
-
-Violence, gore, nudity, minors and celebrity likenesses are usually stopped by moderation more readily when the people look real than when they are drawn. If the picture looks like a celebrity, Seedance may refuse it with a copyright error (see HaryAI's [error guide](https://haryai.com/en/docs/seedance-errors#copyright)).
-
-Plan for it in the script. Write fights as action and outcome, not wound detail. Let sensitive moments be suggested by the cut and the sound rather than shown. On HaryAI, Seedance has Unlock versions with fewer content limits, at a higher price; see the price table in the README. What gets refused and how to rewrite: [Failures and moderation](failures-moderation.md).
-
-## What AI live action is good for
-
-AI saves the most expensive part of a real shoot. Keep that in mind and the choice of story follows:
-
-- **Expensive to shoot for real: AI pays off.** Period pieces, fantasy, post-apocalypse, disaster, mansions and yachts, crowds, effects shots. A real shoot needs sets, locations and effects; AI needs a picture of the place.
-- **Cheap to shoot for real: AI's edge is small.** Dialogue in an office, a flat or on a street can be shot with a few actors and a phone. Done with AI, viewers compare it to the real thing and the flaws show more.
-
-You can also mix them: dialogue shot for real, spectacle and effects filled in with AI. Real footage can also go to HappyWan to be edited or extended (see [Video editing](video-editing.md)). When mixing, grade the AI shots and the real ones to match, or the joins show at once.
-
-Finally, label AI-generated content as each platform requires (see [Upscaling and delivery](upscale-delivery.md)).
+Which frames models tend to refuse, and how to fix them: [failures and moderation](failures-moderation.md).

@@ -1,7 +1,5 @@
 # Appendix: glossary (Chinese and English)
 
-> This appendix is a first draft; missing terms are welcome in the issues.
-
 The terms used across this repo, in the order you meet them making a series. Each has its Chinese name and a one-line meaning; the chapter in brackets has the detail.
 
 ## Pre-production: script and design

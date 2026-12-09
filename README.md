@@ -29,9 +29,9 @@ Script → reference images for the cast, places, vehicles, props and palette �
 
 ### Post-production
 
-14. [Sound after generation: subtitles, music, effects and the mix](docs/post-sound-subtitles.md) (first draft)
-15. [Upscaling and delivery: frame shape, resolution and platform specs](docs/upscale-delivery.md) (first draft)
-16. [Edit rhythm: cutting generated shots into an episode](docs/edit-rhythm.md) (first draft)
+14. [Sound after generation: subtitles, music, effects and the mix](docs/post-sound-subtitles.md)
+15. [Upscaling and delivery: frame shape, resolution, platform specs and AI labels](docs/upscale-delivery.md)
+16. [Edit rhythm: cutting generated shots into an episode](docs/edit-rhythm.md)
 
 ### Models, cost and failures
 
@@ -41,15 +41,15 @@ Script → reference images for the cast, places, vehicles, props and palette �
 
 ### By genre
 
-20. [Anime dramas: the art style is part of the character](docs/anime-drama.md) (first draft)
-21. [Live-action dramas: judged against real actors](docs/live-action-drama.md) (first draft)
-22. [Overseas dramas: dubbing, subtitles and localisation](docs/overseas-drama.md) (first draft)
-23. [Story-driven product ads: a small story in a few seconds](docs/ugc-ads-drama.md) (first draft)
+20. [Anime dramas: the art style and the characters are the brand](docs/anime-drama.md)
+21. [Live-action dramas: viewers judge them as real people](docs/live-action-drama.md)
+22. [Overseas dramas: language, voices and platform rules](docs/overseas-drama.md)
+23. [Story-driven product ads: the story works for the product](docs/ugc-ads-drama.md)
 
 ### Appendices
 
 24. [Appendix: the 万物生 canvas](docs/wanwusheng-canvas.md)
-25. [Appendix: glossary (Chinese and English)](docs/glossary.md) (first draft)
+25. [Appendix: glossary (Chinese and English)](docs/glossary.md)
 
 For a Chinese edition of each chapter, see [README.zh-CN.md](README.zh-CN.md).
 

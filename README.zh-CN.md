@@ -29,9 +29,9 @@
 
 ### 后期
 
-14. [后期声音：字幕、配乐、音效和混音](docs/post-sound-subtitles.zh-CN.md)（初稿）
-15. [放大与交付：画幅、分辨率和平台规格](docs/upscale-delivery.zh-CN.md)（初稿）
-16. [剪辑节奏：把生成的镜头剪成一集](docs/edit-rhythm.zh-CN.md)（初稿）
+14. [后期声音：字幕、配乐、音效和混音](docs/post-sound-subtitles.zh-CN.md)
+15. [放大与交付：画幅、分辨率、平台规格和 AI 标识](docs/upscale-delivery.zh-CN.md)
+16. [剪辑节奏：把生成的镜头剪成一集](docs/edit-rhythm.zh-CN.md)
 
 ### 模型、成本和失败
 
@@ -41,15 +41,15 @@
 
 ### 类型打法
 
-20. [漫剧：画风就是角色的一部分](docs/anime-drama.zh-CN.md)（初稿）
-21. [真人短剧：观众拿真人的标准来看](docs/live-action-drama.zh-CN.md)（初稿）
-22. [海外短剧：配音、字幕和本地化](docs/overseas-drama.zh-CN.md)（初稿）
-23. [剧情带货广告：十几秒里的一个小故事](docs/ugc-ads-drama.zh-CN.md)（初稿）
+20. [漫剧：画风和角色是一部剧的招牌](docs/anime-drama.zh-CN.md)
+21. [真人短剧：观众拿真人的标准来看](docs/live-action-drama.zh-CN.md)
+22. [海外短剧：语言、配音和平台规矩](docs/overseas-drama.zh-CN.md)
+23. [剧情带货广告：故事是为商品服务的](docs/ugc-ads-drama.zh-CN.md)
 
 ### 附录
 
 24. [附录：《万物生》画布](docs/wanwusheng-canvas.zh-CN.md)
-25. [附录：术语中英对照](docs/glossary.zh-CN.md)（初稿）
+25. [附录：术语中英对照](docs/glossary.zh-CN.md)
 
 每一章都有英文版，见 [README.md](README.md)。
 

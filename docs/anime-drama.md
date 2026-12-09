@@ -1,70 +1,47 @@
-# Anime dramas: the art style is part of the character
+# Anime dramas: the art style and the characters are the brand
 
-> This chapter is a first draft; field notes are welcome in the issues.
+Anime dramas (China's 漫剧, AI anime series and motion comics) use the same process as live-action short dramas: script, character sheets, storyboard, first frames, generation, edit. This chapter covers only what differs, based on works whose making has been reported in public. What the reports don't cover, this chapter leaves out.
 
-Anime dramas (China's 漫剧 or 动态漫, motion comics, AI anime series) run on the same process as live-action short dramas: script, character sheets, storyboard, first frames, generation, edit. What differs is what the audience looks at and what it forgives. Live-action viewers watch faces and acting, and anything unnatural breaks the spell. Anime viewers watch the art style and the character designs. They accept looser lips and bigger acting, but if the style changes, it feels like a different show.
+## How some successful anime dramas were made
 
-This chapter covers the judgments where anime differs from live action, and why. The common steps are in the earlier chapters.
-
-## The business shapes the method
-
-Start with how anime dramas are watched. The public sources HaryAI found when building its [anime page](https://haryai.com/en/ai-anime): episodes on Hongguo and Douyin run 1 to 3 minutes, mostly 1 to 2, vertical 9:16, in series of 30 to 80 episodes; a 1 to 2 minute episode has about 8 to 12 shots of 2 to 5 seconds each. The Paper (澎湃新闻) reported that the cost of producing a minute fell several times over during 2025. An analysis on woshipm.com put about 70% of revenue into buying traffic.
-
-Together these mean three things:
-
-- **A series is big, so the assets become a library.** Dozens of episodes and hundreds of shots reuse the same characters and places. Keep the character sheets, the style frame and the colour card in one folder and attach them to every episode. A costume change is made there, once.
-- **Cost per episode decides who survives.** Most of the money goes to traffic, so every saving in production is profit. Anime drama, more than live action, rewards deciding which shots really need video.
-- **Rhythm is designed per episode.** A hook at the start, a cliffhanger at the end. That's when people decide to watch the next one.
-
-## Not every shot needs video
-
-The old motion-comic method: most shots are a single picture with a slow push in, a pan or a slight drift, under the dialogue. Only action and peak emotion are animated properly. Audiences have long been used to it.
-
-That gives anime a choice live action doesn't have: per shot, a picture or a video.
-
-| Kind of shot | Use | Why |
+| Work | What was reported about how it was made | Source |
 |---|---|---|
-| Dialogue, exposition | One keyframe plus a camera move | People are listening; whether the picture moves hardly matters. It costs one image |
-| Emotional close-up (tears, rage, shock) | A short clip, 2 to 4 s | The change in the face is the whole shot |
-| Action, fights, chases | Video, often several shots in one generation | Action has to move, and one generation keeps it connected |
-| Transitions, empty shots | It depends; often a picture is enough | They're short and nobody studies them |
+| 《斩仙台下，我震惊了诸神！》 (2D motion comic, fan fiction on *Journey to the West* and *Investiture of the Gods*) | Over 1 billion plays. Wang Dongmei, vice president of the producer: "AI is only a tool; in the end it has to express human thought." People oversee everything from script to post. The story "draws on the original, with no arbitrary changes or rewrites, to stay compliant" | Reported: [People's Daily Overseas](https://paper.people.com.cn/rmrbhwb/pc/content/202603/23/content_30146543.html) 2026-03-23, [reposted by the NRTA](https://www.nrta.gov.cn/art/2026/3/26/art_3731_72968.html) 2026-03-26 |
+| 《明日周一》, 《西游后传》 | 《明日周一》: 50 episodes, 10 people, 45 days. 《西游后传》: 38 days of repeated revision to keep image quality and shot continuity | Reported: same People's Daily Overseas article |
+| 《我的古董夫君不可能这么好看》 (2D) | Many scenes switch between nine-heads-tall and chibi versions of the characters, and the switches look natural | Reported: [娱乐资本论 on Tencent News](https://news.qq.com/rain/a/20251224A07CYV00) 2025-12-24 |
+| 《小季入室抢劫的爱情》 | The producer said a 3-minute episode costs a little over a thousand yuan to make. The report says labour can be over 35% of the budget, spent on storyboards, keeping characters consistent and syncing sound to picture | Reported: [Sina, reposted by china.com](https://3g.china.com/act/ent/11005281/20260805/49654704.html) 2026-08-05 |
+| 《北境行者》 (25 minutes, cyberpunk with Chinese classical looks; not an anime drama, but also stylised) | 6 people, 18 days. An image tool for the scene plates, Nano Banana's editing to lock the characters, Seedance 2.0 for the video | Reported: [Tencent News](https://news.qq.com/rain/a/20260404A03EJA00) 2026-04-04 |
 
-Across an episode, the shots that need generated video may be only a share of the total. Camera moves over a still can be done in the editor without paying for generation.
+What these reports talk about most isn't the model. It's the human work. Keeping characters consistent takes dedicated labour, and usable shots come from generating again and again and picking. The Sina report puts it plainly: "faces collapsing and lighting going wrong are normal." In an anime drama, most of the effort goes into keeping the show looking like itself.
 
-## The style is held by references; words only help
+## Style and characters: make the images first, then the video
 
-In live action, "the same person" comes down to the face. In anime, "the same character" also means the same style: line weight, colouring, how eyes are drawn, head-to-body ratio. If any of these shifts, viewers feel it's a different show.
+Every workflow in these reports makes images before video. 《北境行者》 set the look of its places with an image tool, fixed the characters with image editing, and only then went to the video model. That matches this repo's [character sheets](character-sheets.md) chapter: one sheet per character, attached as a reference to every shot.
 
-How to hold the style:
+Anime adds one more thing to hold: the art style. Line weight, colouring, how eyes are drawn, head-to-body ratio. If any of them shifts, it feels like a different show. The style is held with images, not words:
 
-- **One style frame.** Before production, make one picture that stands for the show's look. Attach it to every shot and say in the prompt that it sets the style.
-- **The same style words in every prompt.** For example "flat cel shading, thick outlines, low saturation", word for word. "Cel shading" one day and "flat colour" the next reads as two styles to the model.
-- **Block the direction it slides.** Every style tends to slide somewhere. The 万物生 canvas (exported in [ai-film-director-workbench](https://github.com/Phantomlau3674/ai-film-director-workbench), `sources/neowow-wanwusheng`) shows it well. It's an anime drama shot like a film: 62 of its 98 distinct video prompts ask for film grain and 27 for photoreal. To keep the picture from sliding into cartoon, 21 say "NOT cartoon" and 11 say "NOT chibi". If your style is flat 2D, the direction to block is the other way: no 3D render, no realistic skin. Make a few tries, see which way the model drifts, then write that direction into the constraints.
-- **No style change inside a scene.** A flashback or a dream can change style, but for the whole scene, and the prompt says so.
+- **One style frame**, attached to every shot, with the prompt saying it only governs the style.
+- **The same words for the style in every prompt.** This is reasoning, not something a report says: if you describe one style in different words, the model has no reason to treat them as one style.
+- **Rule out the direction your style drifts in.** The 万物生 canvas (the `sources/neowow-wanwusheng` export in [ai-film-director-workbench](https://github.com/Phantomlau3674/ai-film-director-workbench)) is an example. Reports call it an AI comic drama, but its look is filmic and photoreal: 62 of its 98 distinct video prompts ask for film grain, so what it guards against is sliding into cartoon. 21 prompts say "NOT cartoon" and 11 say "NOT chibi". A flat 2D show guards the opposite way: no 3D rendering, no realistic skin texture. Run a few tests, see which way the model leans, then write the constraint.
 
-Drift in the design itself, like proportions or features, is fixed on the character sheet: see "fix only the panel that's wrong" in [Character sheets](character-sheets.md). The canvas has exactly such an edit: "微调左上角和右上角的图片，修改头身比，让头小一点" (adjust the top-left and top-right panels: change the head-to-body ratio, make the head smaller).
+《古董夫君》 shows the style can change, as long as it changes on purpose. The switch between tall and chibi is a running device in that show, and viewers know it's the same character in two modes. A style change with no reason is what breaks the spell.
 
-Prompt example: [`prompts/anime-style-lock.en.txt`](../prompts/anime-style-lock.en.txt) (Chinese: [`.zh.txt`](../prompts/anime-style-lock.zh.txt)).
+Prompt example: [`prompts/anime-style-lock.en.txt`](../prompts/anime-style-lock.en.txt) (Chinese [`.zh.txt`](../prompts/anime-style-lock.zh.txt)).
 
-## Sound: anime voices can go in post
+## Voices: plain lines and emotional scenes handled apart
 
-In live action the lips have to match exactly; viewers see a miss at once. Animated mouths are simple, and audiences raised on dubbed anime are far more forgiving. So anime has an extra option:
+The same Sina report describes the practice: "the basic parts can use TTS, but emotional scenes still need real recording." Most lines get synthesised speech with one fixed voice per character. Crying, shouting and other scenes that rest on the voice go to voice actors. HaryAI doesn't sell voice work, so both use outside tools.
 
-- **Generate with the picture.** Give each character a short voice sample as an audio reference, and the voice holds from the first episode to the last. The canvas has 23 uploaded audio nodes; where they feed video nodes the prompts say "丹眉音色" (Danmei's voice), "小花音色" (Xiaohua's voice), and once "作为萌螃蟹的配音音色锚定" (the voice anchor for the cute crab).
-- **Dub in post.** Give each character one fixed voice in your own voice tool and lay the lines in during the edit. HaryAI doesn't sell voices, so this step uses an outside tool. The upside: lines can change at any time without regenerating the picture.
+The other route is to let the video model generate the sound with the picture, with a voice sample per character as an audio reference. The 万物生 canvas has 23 audio nodes, wired into video nodes with labels such as 「丹眉音色」 ("Danmei's voice") and 「小花音色」 ("Xiaohua's voice"). How to choose and keep voices: [voices](voices.md).
 
-Which one: series with lots of dialogue that may be rewritten are easier with dubbing in post. Shots with few lines, carried by acting and effects, are simpler generated with the picture. Choosing and keeping voices: [Voices](voices.md).
+Speech balloons, sound-effect lettering and effect text all go in during post. Don't ask the video model to draw text (see [post: sound and subtitles](post-sound-subtitles.md)).
 
-Manga sound words, speech bubbles and effect lettering are always added in post. Don't ask the video model to draw text (see [Sound after generation](post-sound-subtitles.md)).
+## Source material and compliance
 
-## Acting can be big, but the same size throughout
+《斩仙台》 is fan fiction, and its producer presents "no arbitrary changes or rewrites" as part of staying compliant. When you adapt an existing work, settle the limits and the rights before you write. Character designs borrowed from someone else's work may be refused by the platform (see Hongguo's rules in [live-action dramas](live-action-drama.md)).
 
-Anime acting can go bigger than live action: eyes wide, body thrown back, a frozen scream. The canvas's Shaw Brothers parody asks for exactly that: "樵夫邵氏70年代夸张表演范式——眼睛瞪大张大嘴巴大叫"啊！"" (the woodcutter in 1970s Shaw Brothers overacting: eyes wide, mouth open, a shout). But keep the level the same across the series. Restrained one episode and broad the next reads as a change in the character.
+## What has no public source yet
 
-Set the show's acting scale first and write it into every prompt. Where the canvas doesn't want exaggeration, it says so plainly: "NOT exaggerated cute deformation".
+How many shots per episode are a still with a camera move and how many are video, how known anime-drama teams lock the style (LoRA, reference images), whether their voices are AI or actors: we found no reliable public account. If you have one, add it in the issues.
 
-## Choosing a model
-
-How many reference images a shot takes matters for anime: the character sheets, the style frame, the colour card and the set all go in together. HaryAI's anime page budgets on HappyWan, which takes up to 50 reference images and makes up to 45 seconds a take, so a whole exchange of lines fits in one shot. Seedance's limits differ by version; see the [model list](https://haryai.com/models.json). More in [Choosing models](choosing-models.md).
-
-One more thing: none of the video models we checked offers a switch called "anime mode". The style is held only by the first frame or the references.
+When choosing a model, how many reference images a shot accepts matters for anime. Limits differ by model and version; see the [model list](https://haryai.com/models.json) and [choosing models](choosing-models.md).

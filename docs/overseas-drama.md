@@ -1,66 +1,52 @@
-# Overseas dramas: dubbing, subtitles and localisation
+# Overseas dramas: language, voices and platform rules
 
-> This chapter is a first draft; field notes are welcome in the issues.
+AI short dramas for audiences outside China follow the same process as domestic ones. The hard parts are language and platforms. This chapter rests on public reporting about overseas AI dramas and on the platforms' published rules. We found no first-hand account of which voices or lip-sync any overseas hit used, so that part is reasoning, and marked as such.
 
-A short drama for audiences abroad runs on the same process as one for China. The hard part is language and culture. Take a Chinese drama, translate it and add an English dub, and viewers know at once it came from elsewhere: the lips don't match, the lines sound translated, the shop signs are in Chinese, and people don't react the way locals do. AI offers a choice that didn't exist before. Instead of shooting a Chinese version and translating it, you can generate in the target language from the start, so the characters speak English, Spanish or Japanese themselves.
+## What overseas AI drama looks like now
 
-This chapter is about choosing between the two routes, generating in the target language or localising a finished version, and what to watch on each.
+| Fact | Source |
+|---|---|
+| Share of AI titles among new releases on the leading micro-drama apps outside China: 3% in Q1 2026, 28% in Q2, about two-thirds in Q3 (Owl & Co, 20 platforms) | Reported: [The Hollywood Reporter on Yahoo](https://www.yahoo.com/entertainment/tv/articles/two-thirds-microdramas-released-latest-140000917.html) 2026-10-20 |
+| The best-performing AI title in Q3 was ReelShort's *The Great and Powerful Genie*. But on ReelShort, live-action titles were more likely than AI titles to still be in the top 10% by views 30 days after release | Reported: same |
+| *Genie* is an AI-animated remake of ReelShort's own live-action *Djinn Under Contract*, keeping most of the script, released 54 days later. The original drew 68.7 million views in its first 30 days, the AI version 133.9 million. Owl & Co counted 87 such remakes on ReelShort and DramaBox in Q3 | Unverified: [Lab Thoughts (Substack, citing Owl & Co)](https://labthoughts.substack.com/p/when-a-microdrama-gets-a-second-version) 2026-10-22 |
+| A 10-day live-action micro-drama shoot in the US costs $100,000 to $250,000; AI costs $60,000 to $100,000. Live-action titles on ReelShort, DramaBox and DramaWave fell nearly 70% from July to November | Reported: [TheWrap on Yahoo](https://www.yahoo.com/entertainment/tv/articles/microdrama-gold-rush-already-over-140000979.html) 2026-12-09 |
+| *Fruit Love Island*: an anonymous account's vertical AI series in English, using generative AI for visuals, voices and script, parodying the reality show *Love Island*. From 13 March 2026 on TikTok and YouTube, 28 episodes of 2 to 4 minutes, over 3 million followers in nine days | Reported: [Wikipedia (citing CNN, WSJ, BBC and others)](https://en.wikipedia.org/wiki/Fruit_Love_Island) |
+| A Changsha company remade a hit Chinese short drama as an AI drama for overseas, launched English, Spanish and Portuguese versions together, reached fifth on an overseas AI short-drama daily chart and earned nearly a million yuan in two months | Reported: [Xinhua via 21jingji](https://m.21jingji.com/article/20261110/herald/142848f44e2e98ffad9758c29776369e.html) 2026-11-10 |
+| Same report: the Malanshan AI dubbing and subtitle platform covers over 40 languages, cut subtitle translation of 120 minutes from at least 3 days to 4 to 5 hours, and had translated and dubbed 16,000 short-drama runs by October | Reported: same |
 
-## How overseas short dramas are watched
+Together these show two ways of working:
 
-Vertical drama apps abroad look much like the Chinese ones. ReelShort's App Store listing says episodes run about 1 to 2 minutes; TheWrap and CNBC reported about 90 seconds in 2025. Vertical 9:16, a hook every episode, later episodes unlocked by paying. The rhythm logic is the same as at home: grab people at the start, stop on a cliffhanger (see [Edit rhythm](edit-rhythm.md)).
+- **Make it in the target language.** *Fruit Love Island* was English from the start, with lines, voices and picture generated together. ReelShort's *Genie* took an English script that had already worked and remade it as AI.
+- **Adapt a Chinese drama, then spread it across languages.** The Changsha company made the AI version first, then released three languages at once, with translation and dubbing done on an AI platform.
 
-What really differs is the audience. They can hear whether a native speaker wrote the lines, and see whether the people, homes and streets are theirs.
+One more thing worth keeping in mind: AI titles are now most new releases, yet on ReelShort live-action titles stay near the top longer. AI lowers the cost of making a drama. How long people keep watching still depends on the drama.
 
-## Two routes: generate, or localise afterwards
+## Choosing a route (reasoning)
+
+This table is worked out from how the tools behave. No team has published comparison data:
 
 | | Generate in the target language | Make one version, then dub and subtitle |
 |---|---|---|
-| Lips | Voice and picture come together, so the lips match | A new language means the lips don't match: use an outside lip-sync tool, or live with it |
-| Line timing | Shots are sized to the lines in that language | Translated lines run longer or shorter and may not fit the shot |
-| Several languages | Every speaking shot is generated again per language | The picture is made once; each language adds a dub and subtitles |
-| Suits | One main market; live action; dialogue-heavy, close-up scenes | Many markets at once; anime; scenes carried by picture and music |
+| Lips | Voice and picture come out together, so the lips match | After a language change the lips don't match; use an outside lip-sync tool, or accept it |
+| Several languages | Regenerate every speaking shot per language | Picture made once; each language adds one dub and one subtitle file |
+| Better for | One main market; photoreal dramas with close-up dialogue | Many markets at once; animated styles; little dialogue |
 
-The deciding question is how much the lips matter. Live action is full of close-ups and viewers watch mouths, so a dub that misses the lips stands out. Anime audiences are used to dubbed animation and far more forgiving (see [Anime dramas](anime-drama.md)). So a live-action drama aimed at one market is safer generated in that language, and an anime drama going into many languages is cheaper localised.
+The routes can be mixed: generate for the main market, dub and subtitle for the rest. HaryAI doesn't sell lip-sync or dubbing, so those use outside tools.
 
-You can mix them: generate in the main market's language, and dub and subtitle that version for the others.
+## Generating directly: put the language in the prompt
 
-## Generating: the language goes in the prompt
+The language and accent the video model speaks in are set in the prompt. The 万物生 canvas (the `sources/neowow-wanwusheng` export in [ai-film-director-workbench](https://github.com/Phantomlau3674/ai-film-director-workbench)) sets dialects in a way you can reuse: 6 prompts ask for Tianjin dialect ("all dialogue in Tianjin pronunciation"), 7 mention Cantonese, and some say "all dialogue Mandarin Chinese, in the Shaw Brothers dubbing voice". A foreign language works the same way: write the lines in that language in quotes, then one sentence on the accent for all dialogue. The lines themselves should be written or revised by a native speaker; a literal translation sounds translated however well it's spoken. Before the real run, test one speaking shot at 480p and listen to the language, accent and pace.
 
-What language and accent the video model speaks is written in the prompt. In the 万物生 canvas (exported in [ai-film-director-workbench](https://github.com/Phantomlau3674/ai-film-director-workbench), `sources/neowow-wanwusheng`), 6 prompts ask for the Tianjin dialect ("所有对白天津话发音", all dialogue in Tianjin dialect), 7 mention Cantonese, some say "所有对白Mandarin Chinese普通话邵氏配音腔" (all dialogue in Mandarin, Shaw Brothers dubbing style), and some say the opposite, "NOT普通话发音(用低沉沙哑男声)" (not Mandarin pronunciation; a low, rough male voice). A foreign language is written the same way as a dialect: put the lines in quotes in the target language, then add a sentence saying what language and accent all dialogue is in.
+Prompt example: [`prompts/overseas-dialogue.en.txt`](../prompts/overseas-dialogue.en.txt) (Chinese [`.zh.txt`](../prompts/overseas-dialogue.zh.txt)).
 
-Things to watch:
+## Localising afterwards: start from a clean master
 
-- **Have a native speaker write the lines, or at least revise them.** The model can say English naturally, but if the lines were translated word for word from Chinese, they sound translated however well they're spoken. Best is a script written in the target language; next best, a native speaker goes through every line before generation.
-- **Name the accent.** Viewers hear American, British and Australian accents. Write the accent of the market. If it comes out wrong, change the prompt and generate again; that's easier than fixing it after.
-- **Try one line first.** Before the real run, make one speaking shot at 480p and check language, accent and pace before rolling out.
-- **Fix each character's voice.** Give each character a voice sample in the target language as an audio reference, and the voice holds across the series (see [Voices](voices.md)).
+If you go the dub-and-subtitle route, keep these when you finish the edit: a clean master with no burned-in subtitles, separate tracks for dialogue, effects and music, and a timed subtitle file. A new language replaces only the dialogue track (see [post: sound and subtitles](post-sound-subtitles.md)). Signs, screens and packaging in the frame often come out in Chinese or as gibberish; any text that must be read goes in during post.
 
-Prompt example: [`prompts/overseas-dialogue.en.txt`](../prompts/overseas-dialogue.en.txt) (Chinese: [`.zh.txt`](../prompts/overseas-dialogue.zh.txt)).
+## Platform rules
 
-## Localising: start from a clean version
+- **YouTube**: disclose AI-generated or altered content that looks realistic. Clearly unrealistic or animated content, and AI used only for scripts or captions, needs no disclosure. For animated AI content the label appears in the expanded description (official: [YouTube Help](https://support.google.com/youtube/answer/14328491?hl=en)).
+- **TikTok**: the Community Guidelines require a label on AI content showing "realistic-looking scenes or people"; unlabelled content may be removed, restricted or labelled by TikTok (official: [TikTok Community Guidelines](https://www.tiktok.com/community-guidelines/en/integrity-authenticity), version effective 2026-09-24).
+- **Originality**: after *Fruit Love Island* took off, a creator said publicly it copied her series *How Different Fruits Act* (reported: [TODAY on Yahoo](https://www.yahoo.com/entertainment/articles/black-creator-says-ai-fruit-164743401.html) 2026-04-06). An AI version of someone else's idea gets called out abroad too.
 
-On this route, keep these when the episode is finished (see [Sound after generation](post-sound-subtitles.md)):
-
-- **A clean cut with no burned-in subtitles.** With subtitles burned in, the new ones go on top, which looks bad and covers the picture.
-- **Dialogue, effects and music as separate tracks.** A new language replaces only the dialogue track; effects and music stay. Without separate tracks, the whole series' sound has to be rebuilt.
-- **A timed subtitle file.** Translation starts from it, so nothing has to be retimed.
-
-Dubbing and lip sync use outside tools; HaryAI doesn't sell them. The dub voice has to fit the character: if the picture shows a twenty-year-old woman, the voice can't be middle-aged.
-
-Watch reading speed in subtitle translation. The same line is usually longer in English subtitles than in Chinese. If it doesn't fit on one line it has to split, and then viewers have to read faster. Where subtitles can't keep up, translate more loosely and shorter rather than leave viewers unable to finish reading.
-
-## The picture needs localising too
-
-Beyond language, the picture also gives away where a drama came from:
-
-- **Text in the picture.** Signs, phone screens, papers and packaging often come out in Chinese or as gibberish. Write "all signs and screen text are in English" in the prompt, keep text out of the main subject, or composite it in post. Any text that must be read is done in post.
-- **People.** Design the character sheets for the audience of the market. On HaryAI, real people's photos work as Seedance references, so a local actor's photo can be the base of a sheet. Get that person's consent before using their face.
-- **Places and props.** House styles, streets, cars (which side the wheel is on), money, power sockets, tableware. The set pictures themselves should look local (see [Sets, props and palette](sets-props-palette.md)).
-- **How people react.** Greetings, arguments and affection differ a lot between cultures. Have a native speaker read the script at the script stage. That's far cheaper than fixing it after generation.
-
-## Genres and platform rules
-
-On genre, don't assume what works in China works abroad. Look at what tops the short-drama apps in your market. Press coverage of apps like ReelShort often mentions werewolves, billionaire romance, revenge and mafia romance, but every market differs; go by the charts you see yourself.
-
-On platform rules: AI-generated ads on TikTok need "This ad contains AI-generated content" turned on, and YouTube also asks creators to label realistic synthetic content. Mind the music rights: YouTube's rights matching recognises protected music, so use music cleared for commercial use, or none (see [Sound after generation](post-sound-subtitles.md)).
+We found no published rules on how apps like ReelShort or DramaBox want AI content labelled.
