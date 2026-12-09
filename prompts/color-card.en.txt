@@ -1,0 +1,1 @@
+A clean color palette swatch card for a film's colour reference. Horizontal 16:9, white background, [10 to 13] swatches in one evenly spaced row, each a flat rectangle of a single colour with its hex code in small sans-serif type under it: [#2D2A2A dark bronze, #6B4A2E ochre red, #4FC3D9 lost-tech cyan, ...]. Nothing else in the image.
