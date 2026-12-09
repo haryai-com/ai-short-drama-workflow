@@ -1,0 +1,21 @@
+Below is the story of a vertical [short drama / comic drama]. Cut it into episodes and segments for an AI video model to make.
+
+Constraints:
+- Each episode runs about [90] seconds; [N] episodes in all.
+- The video model makes at most [15] seconds in one go, so each episode is cut into segments. A segment is one generation and runs no longer than [15] seconds.
+- Put segment breaks where the place, the time, the light or the cast changes. One dramatic beat per segment.
+- Each episode opens straight on a conflict, a danger or a question, not on the setting. Where a sound can arrive before the picture, write the sound.
+- Each episode ends at the moment of the turn. Leave out the character's reaction; it opens the next episode.
+
+For each episode, first write its turn in one sentence. Then give one line per segment with:
+1. The segment number and its beat, in one sentence
+2. Its length, and single take or cuts within it
+3. The place, the time and the light, and whether they carry over from the segment before
+4. Every person, creature, vehicle and prop in it (each will need a reference image)
+5. The shot list: each shot's seconds, shot size, camera position, action, lines and sound. Give seconds by how long the viewer needs to read the picture and whether they should linger; they add up to the segment's length.
+6. The way in and the way out: which picture of the previous segment it picks up from, and which picture it ends on
+
+Don't write the art style or any prompts, only the structure.
+
+The story:
+[paste the story]

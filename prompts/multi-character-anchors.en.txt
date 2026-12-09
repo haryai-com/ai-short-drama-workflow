@@ -1,0 +1,24 @@
+Image 1 is Lin, her visual anchor: her black shell jacket, charcoal trousers and white trainers stay exactly as in this image. In this clip she is soaked and out of breath from running. She appears in shots 1 and 2.
+Image 2 is Jie, his visual anchor: his grey hoodie, black helmet and the guard on his left wrist stay exactly as in this image. In this clip he sits on the motorbike and doesn't get off. He appears in shot 2 only.
+Image 3 is the shopkeeper, her visual anchor: her red apron and pinned-up hair stay as in this image. She appears in shot 1 only, seen from behind and in profile.
+Image 4 is the anchor for the front of the convenience store: the glass door, the lightbox and the step stay as in this image.
+Audio 1 is Lin's voice. Audio 2 is Jie's voice.
+Jie must not appear in shot 1. The shopkeeper must not appear in shot 2.
+
+[Positions]
+Shot 1: Lin is mid-ground on the left of the frame, facing right. The shopkeeper is in the foreground on the right, her back to the camera, out of focus.
+Shot 2: Jie is on the right of the frame, on the motorbike, facing left. Lin enters from the left and stops by the front wheel.
+
+[Shot 1, 0 to 5 s]
+Medium shot, locked off. Lin pushes the glass door open and looks right, at the shopkeeper.
+Lin (audio 1, out of breath, low): "Has anyone come asking for me?"
+The shopkeeper doesn't turn round. She shakes her head and goes on wiping the counter. She says nothing.
+
+Hard cut.
+
+[Shot 2, 5 to 10 s]
+Medium shot, locked off. Jie lifts his visor and looks left, at Lin.
+Jie (audio 2, calm, slow): "Get on."
+Lin doesn't answer. She glances behind her and climbs on the back.
+
+[Constraints] The three never swap clothes, hair or accessories. Each line is spoken only by the person named before it. Anyone not speaking keeps their mouth still. No subtitles.

@@ -1,0 +1,5 @@
+Image 1 is the set reference for [the place]. Keep the same space: the walls, windows, doors, the position and look of every piece of furniture, and the camera angle stay exactly as they are.
+
+Change only the light: [e.g. now late at night, a dark blue night sky outside the window, only the warm desk lamp on, bright where the lamp reaches and the rest of the room in shadow].
+
+Change nothing else. No people and no text in the picture.

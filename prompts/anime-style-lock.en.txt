@@ -1,0 +1,5 @@
+Image 1 is the style anchor for the whole series: Japanese-style 2D animation, flat cel colouring, thick black outlines, low saturation, a single level of shadow. Render lines and colouring exactly as in this image.
+Image 2 is the visual anchor for A-Li: her hair, the way her eyes are drawn, her head-to-body ratio and her red scarf exactly as in this image. In this clip she has just been crying and her eyes are red.
+Image 3 is the colour card for the whole clip. Use only its colours.
+Shot 1: ...
+Style constraints: no 3D render, no realistic skin texture, no film grain, no ray-traced highlights. Acting at the same scale as earlier episodes: clear expressions, but no chibi deformation. No subtitles. No watermark.

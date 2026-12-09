@@ -1,0 +1,6 @@
+Replace the [thing to replace] in [who]'s hand in Video 1 with the [new thing] from Image 1: [its key details: material, colour, size, how it's held]. Change nothing else.
+
+(To remove something:)
+Remove the [thing to remove] [where] on [who] in Video 1. Make no other change.
+
+(On Seedance, where the prompt has no Video 1 numbering, write "in the video" and cite the new thing's image the way your tool binds references. One change at a time.)

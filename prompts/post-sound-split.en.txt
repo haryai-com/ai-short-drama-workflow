@@ -1,0 +1,7 @@
+Sound: only the sounds that happen in this shot, in order.
+0 to 2 s: the stairwell of an old apartment block, a TV somewhere far off, the faint hum of the stairwell light.
+At 2 s: a key turns in the lock with a click.
+At 3 s: the door is shoved open and hits the wall with a dull bang.
+At 4 s: Lin Xia says (female voice, holding back anger, fast): "How long were you going to keep this from me?"
+At 5 s: Lin Xia's quick breathing, then all the stairwell sound drops out and there is silence.
+The lock and the bang must sound clearly different. No background music. No subtitles. No watermark.

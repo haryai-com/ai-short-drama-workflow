@@ -47,7 +47,7 @@ Why four panels:
 1. **More pixels for the face.** A video model recognises a person mostly by the face. In three strips each face is the size of a fingernail; here the front and the profile get a panel each.
 2. **No text.** A video model treats words in a reference as part of the picture, so labels can turn up in the clip.
 3. **A body panel without the face.** To change the face or the make-up, edit the top two panels; to change the outfit, edit the bottom left one. Neither touches the other.
-4. **A hit was made this way.** 万物生 (Wan Wu Sheng), an AI comic drama with over 100 million views, uses this layout. Its whole canvas was exported to GitHub ([ai-film-director-workbench](https://github.com/Phantomlau3674/ai-film-director-workbench), `sources/neowow-wanwusheng`): all 148 video nodes are Seedance 2.0; each shot takes 0 to 9 images, characters, scenes, vehicles and a colour card together; and the sheets go in whole, never cut up.
+4. **A hit was made this way.** 万物生 (Wan Wu Sheng), an AI comic drama with over 100 million views, uses this layout. Its whole canvas was exported to GitHub ([ai-film-director-workbench](https://github.com/Phantomlau3674/ai-film-director-workbench), `sources/neowow-wanwusheng`): all 148 video nodes are Seedance 2.0 (111 of them with a prompt); each shot takes 0 to 9 images, characters, scenes, vehicles and a colour card together; and the sheets go in whole, never cut up.
 
 ## Making one
 

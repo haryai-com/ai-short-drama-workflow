@@ -1,0 +1,5 @@
+Images 1 to [N] show the same [place] from different angles. From them, make a top-down floor plan of the place: looking straight down, 16:9 landscape.
+
+Draw where [the main fixtures: the mast, the ship's wheel, the rail, the hatch] are, matching how they sit in the images. [If you need blocking: mark [character] at [position] as a simple figure outline, with the direction they face.]
+
+A clean floor-plan style, light background, clear lines. No character detail, no decoration.

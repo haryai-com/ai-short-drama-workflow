@@ -47,7 +47,7 @@ AI 视频模型每生成一个镜头，都会重新「想象」一次人物。�
 1. **脸的像素多。** 视频模型认人主要靠脸。三等分竖条里每张脸只有指甲盖大，四格里正脸和侧脸各占一格。
 2. **没有文字。** 视频模型会把图里的字当成画面的一部分，标签可能出现在视频里。
 3. **身体那格不露脸。** 以后要换脸、改妆，只改上面两格；要换衣服，只改左下格，互不影响。
-4. **有人用它做出了爆款。** 播放破亿的 AI 漫剧《万物生》用的就是这个版式。它的整张画布被人导出到了 GitHub（[ai-film-director-workbench](https://github.com/Phantomlau3674/ai-film-director-workbench) 的 `sources/neowow-wanwusheng`）：148 个视频节点全部是 Seedance 2.0；每个镜头接 0 到 9 张图，人物、场景、载具、色卡一起进；人设图都是整张接进去的，没有切开。
+4. **有人用它做出了爆款。** 播放破亿的 AI 漫剧《万物生》用的就是这个版式。它的整张画布被人导出到了 GitHub（[ai-film-director-workbench](https://github.com/Phantomlau3674/ai-film-director-workbench) 的 `sources/neowow-wanwusheng`）：148 个视频节点全部是 Seedance 2.0（其中 111 个带提示词）；每个镜头接 0 到 9 张图，人物、场景、载具、色卡一起进；人设图都是整张接进去的，没有切开。
 
 ## 怎么做
 

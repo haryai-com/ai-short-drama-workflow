@@ -1,0 +1,14 @@
+Each line is one way to write a camera move. Pick the line a shot needs and put it in that shot's "Camera" part. Replace what's in brackets.
+
+Locked off: the camera is fixed on a tripod, no camera movement, only a very slight handheld breath (texture, not a move).
+Tracking: the camera is straight in front of [character], backing away at a steady pace on a stabiliser, about 2 m from her, at chest height, framing her from the waist up, always centred. No push-in, no orbit.
+Lateral tracking: the camera is about 3 m to [character]'s side and moves parallel to her at her speed. It never moves closer or farther, only sideways. Her whole body stays in frame, from the top of her head to the soles of her shoes.
+Push-in: a slow, steady push from [starting framing, e.g. the whole phone on the table] to [end framing, e.g. the message on its screen], then hold.
+Pull-back: start on [e.g. her face] and pull back at a steady pace, keeping the same overhead angle, revealing [first thing], then [second thing], and stop on [the final wide shot].
+Pan: the camera doesn't move, it only pans, following [character] from frame left to frame right. When she runs out of frame the camera stops and stays still.
+Orbit: start on [character]'s front three-quarter and circle clockwise to her right side while slowly pushing in. Stop on a side medium close-up (waist to top of head) and hold for half a second.
+Spin in place: the camera is fixed at [position] and turns once on its own vertical axis at a steady speed, back to where it started. No orbit; the camera never leaves its spot.
+Whip pan: [character] snaps her head to the right. The camera whips right with her, the picture turns to horizontal motion blur for about half a second, and lands on [the new picture]. After landing, the camera is completely still.
+Jolt: at [the moment of impact] the camera is shaken once. One jolt only; afterwards it stays where it is with just a slight handheld breath.
+Wipe: at second [N], a [passer-by / newspaper / curtain] crosses the foreground and covers the whole frame for about half a second. When it clears, [the character is in outfit 2 / we are somewhere else].
+Ending on a wipe (to join the next clip): in the last 2 seconds, [a foreground object] moves in front of the lens against the light and becomes a black silhouette filling the frame; end in near-total black. The next clip starts in black, and the foreground object slides out of frame.

@@ -1,0 +1,7 @@
+A set reference image of [the place], used as a visual anchor for AI video. [Style, e.g. a photoreal film still, 35mm film grain]. [16:9 landscape / 9:16 portrait, matching the video].
+
+The picture: one wide view, looking [the way this place is most often filmed, e.g. from the doorway towards the window], showing [the main fixtures the drama uses: the bed, the desk, the window, the door to the bathroom] and where they sit relative to each other.
+
+Light: [the light this place has in the drama, e.g. early evening, warm orange sun slanting in through the window on the right, the rest of the room dim].
+
+No people, no animals and no text anywhere in the picture.

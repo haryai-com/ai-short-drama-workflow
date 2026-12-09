@@ -1,0 +1,13 @@
+A [5]-panel film storyboard, the [5] panels stacked top to bottom in one column. Each panel is [16:9 landscape / 9:16 portrait], the same ratio as the final video, and all [5] are the same size.
+
+Drawing: pencil line work with grey marker shading on off-white paper. Deliberately rough and abstract, not a finished illustration. Every person is a stick figure or simple body shape with no face, no clothing detail and no accessories, showing only position and pose. Every object is a simple geometric shape ([e.g. the ship a rectangle, the sail a triangle, a crate a box]). Red pencil arrows only, for camera moves and the direction of action; everything else is grey.
+
+Under each panel, a small label: shot number, shot size, lens, seconds, sound effects.
+
+Panel 1: [shot size and camera position; who is where in the frame and which way they move. Label: 1 / extreme wide / 24mm / 2s / SFX: ...]
+Panel 2: [...]
+Panel 3: [...]
+Panel 4: [...]
+Panel 5: [...]
+
+No colour, nothing photoreal, no faces or costumes, and no text or decoration besides the labels and the red arrows.

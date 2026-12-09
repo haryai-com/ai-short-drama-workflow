@@ -1,0 +1,14 @@
+Colour card for segment [N]: [what happens in it, one sentence].
+
+13 colours = [6] shared across segments + [7] new in this segment.
+
+Shared (copy the codes from the shared list, don't change them):
+1. [colour name] #[hex] ([what it paints, e.g. the background sky])
+2. ...
+
+New in this segment:
+7. [colour name] #[hex] ([which part of which new person or thing])
+8. ...
+[If this segment's light differs from the earlier ones, list the light too: direct light #[hex] (lit side), shadow #[hex] (shaded side)]
+
+A colour reference card for film production. 16:9 landscape, white background, 13 swatches evenly spaced in one row, each a flat solid rectangle with no gradient or texture, its hex code in small sans-serif type underneath. Nothing else in the picture.
