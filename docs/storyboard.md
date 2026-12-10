@@ -70,6 +70,35 @@ For a vertical drama, draw each panel 9:16. The canvas has no vertical examples,
 
 Prompt: [`prompts/storyboard-sketch.en.txt`](../prompts/storyboard-sketch.en.txt). The line that cites the storyboard in the video prompt: [`prompts/storyboard-anchor-line.en.txt`](../prompts/storyboard-anchor-line.en.txt).
 
+## Our example: Lin stops and turns on the man following her
+
+A 6-second, three-shot vertical scene: a man has followed Lin all the way, and she finally stops and turns to face him. He is only ever seen from behind. The shot list first:
+
+Line of action: in every shot the man is on the left of frame and Lin on the right, so every camera stays on his side.
+
+| # | Seconds | Shot size | Camera and lens | In frame | Sound | Cut |
+|---|---|---|---|---|---|---|
+| 1 | 0–2 | Wide | Eye level, low over the man's right shoulder, 35mm | His blurred back in the left foreground; down the wet street on the right, Lin runs away from camera, slows, stops and turns to face him | Rain, footsteps slowing to a stop | Picks up the chase |
+| 2 | 2–4 | Close-up | Eye level, in front of Lin, 85mm | Lin's face and shoulders, rain running down, breathing hard, her look going from scared to fixed as she stares frame-left at him (off-screen) | Rain, her breath | Cut on her turn |
+| 3 | 4–6 | Medium over-the-shoulder | Eye level, behind the man's right shoulder, 50mm | His back fills the left third; Lin on the right, a few steps away, takes one step toward him, chin up. He doesn't move or turn. Ends on the stand-off | Rain, one footstep | Ends on the stand-off |
+
+Then the board, drawn from the list ([prompt](../prompts/storyboard-lin-confrontation.en.txt)):
+
+<img src="../examples/storyboard/lin-confrontation-storyboard.webp" width="700">
+
+Worth noting:
+
+- **Vertical panels go side by side.** The clip is 9:16, so each panel is too. Three tall panels stacked would be taller than any ratio an image model makes; side by side they make one 16:9 image. Only landscape panels stack.
+- **No faces, only positions and poses.** In panels 1 and 3 the dark shape in front is the man's back; Lin is a stick figure, and her look comes from the character sheet.
+- **Red arrows mark only movement**: her stop and turn in panel 1, her step toward him in panel 3.
+- **One label per panel**: shot, size, lens, seconds. That's why the board was made with an image model good at legible text, at 1K: the drawing is meant to be rough.
+
+The video prompt is written from the shot list, with one line at the top for the board ([full prompt](../prompts/storyboard-lin-video.en.txt)):
+
+> Image 2 is the storyboard: follow its 3 panels in order for the camera position, shot size and where each person stands, one panel per shot, and take nothing else from it, not its pencil look, paper, grey, red arrows or labels.
+
+We didn't shoot this clip. A storyboard earns its keep before filming: cameras, positions and cuts settled on one cheap image cost less than re-rolling camera positions in video. How to check the clip once shot is in the last section of this chapter.
+
 ## The other storyboards on the canvas, and what each was for
 
 By the export repo's classification the 万物生 canvas has 9 storyboard images, and only three are wired into video nodes, all stick-figure boards: five panels for segments 5 and 8, four for segment 6. The others are worth a look for what they show a storyboard can and can't do:

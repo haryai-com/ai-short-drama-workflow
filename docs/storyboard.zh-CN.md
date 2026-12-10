@@ -68,6 +68,35 @@
 
 提示词：[`prompts/storyboard-sketch.zh.txt`](../prompts/storyboard-sketch.zh.txt)；视频里引用分镜的那一行：[`prompts/storyboard-anchor-line.zh.txt`](../prompts/storyboard-anchor-line.zh.txt)。
 
+## 我们的例子：Lin 停下来，转身面对跟踪她的人
+
+一场 6 秒、三个镜头的竖屏戏：Lin 被一个男人跟了一路，终于停下来，转身面对他。男人从头到尾只露背影。先写镜头表：
+
+动作轴线：每个镜头里男人都在画面左边，Lin 在右边，所有机位都留在男人这一侧。
+
+| 镜号 | 秒数 | 景别 | 机位和焦段 | 画面 | 声音 | 衔接 |
+|---|---|---|---|---|---|---|
+| 1 | 0–2 | 远景 | 平视，男人右肩后方偏低，35mm | 前景左边是男人虚化的背影；湿漉漉的街道深处，Lin 在画面右侧往前跑，慢下来，停住，转身面向他 | 雨声，脚步声由急到停 | 接上一段的追逐 |
+| 2 | 2–4 | 特写 | 平视，Lin 正前方，85mm | Lin 的脸和肩，雨水顺着脸流，大口喘气，眼神从害怕变成定住，看向画面左边（画外的他） | 雨声，喘息 | 在她转身的动作上切 |
+| 3 | 4–6 | 中景过肩 | 平视，男人右肩后方，50mm | 男人背影占画面左边三分之一；Lin 在右边几步外，朝他迈一步，抬起下巴盯着他。他不动，不回头。停在两人对峙 | 雨声，一声脚步 | 停在对峙上 |
+
+然后按镜头表出分镜图（[提示词](../prompts/storyboard-lin-confrontation.en.txt)）：
+
+<img src="../examples/storyboard/lin-confrontation-storyboard.webp" width="700">
+
+几个值得说的地方：
+
+- **竖屏的格子横着排。** 成片是 9:16，所以每格也是 9:16。三个竖格如果上下叠，整张图会比任何生图模型支持的比例都高，所以三格并排，正好拼成一张 16:9 的图。横屏的格子才上下叠。
+- **人没有脸，只有位置和姿态。** 第 1 格和第 3 格里，前景那团深色就是男人的背影，Lin 只是一个火柴人，她的长相交给人设图。
+- **红箭头只标动作方向。** 第 1 格是她停下转身，第 3 格是她朝他迈出的那一步。
+- **标签一格一行**：镜号、景别、焦段、秒数。所以选了一个擅长画清楚文字的生图模型，出 1K 就够，画面本来就是草图。
+
+视频提示词照镜头表写，开头一行交代分镜图负责什么（[完整提示词](../prompts/storyboard-lin-video.en.txt)）：
+
+> Image 2 is the storyboard: follow its 3 panels in order for the camera position, shot size and where each person stands, one panel per shot, and take nothing else from it, not its pencil look, paper, grey, red arrows or labels.
+
+这条视频我们没有拍。分镜的用处在开拍前：机位、站位、切点在一张很便宜的图上定下来，比在视频里一次次重抽机位省钱。拍的时候怎么对，见本章最后一节。
+
 ## 画布里另外几种分镜，各用来做什么
 
 按导出仓库的分类，《万物生》画布里一共有 9 张分镜类的图，接进视频节点的只有三张火柴人分镜：段5 和段8 的五格，段6 的四格。其他几种也值得看，因为它们说明了分镜还能干什么、不该干什么：
